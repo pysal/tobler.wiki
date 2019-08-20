@@ -1,5 +1,5 @@
   - [x] move scanlines from master
   - [ ] example notebooks with the approaches (actual data)
   - [ ] enhance readme
-  - [ ]tests
+  - [ ] tests
   - [x] move it over to pysal github repo
