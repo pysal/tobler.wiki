@@ -4,3 +4,4 @@
   - [ ] tests
   - [x] move it over to pysal github repo
   - [ ] decide on "working?" notebooks
+  - [ ] rename examples -> notebooks
