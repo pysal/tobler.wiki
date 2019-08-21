@@ -3,4 +3,4 @@
   - [ ] enhance readme
   - [ ] tests
   - [x] move it over to pysal github repo
-  - [ ] decide on notebooks
+  - [ ] decide on "working?" notebooks
